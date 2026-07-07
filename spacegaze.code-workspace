@@ -1,0 +1,13 @@
+{
+	"folders": [
+		{
+			"path": "../spacegaze"
+		},
+		{
+			"path": "."
+		}
+	],
+	"settings": {
+		"liveServer.settings.multiRootWorkspaceName": "jupiter moons"
+	}
+}
